@@ -1,0 +1,9 @@
+﻿Modelo,Variables de control,RMSE sin energía,RMSE con energía,Mejora del RMSE (media),Mejora del RMSE (d.e.),ΔR² (media),Particiones en que mejora
+Red neuronal (MLP),Controles socioeconómicos,19.6607,18.7787,0.882,0.7459,0.0606,13
+Red neuronal (MLP),+ territorio (región y ruralidad),17.4429,17.1362,0.3067,0.6068,0.0195,12
+Red neuronal (MLP),+ conectividad del hogar,17.0022,16.9533,0.0489,0.4395,0.0033,10
+Red neuronal (MLP),+ territorio y conectividad (todo),15.7775,15.6823,0.0952,0.5248,0.0051,8
+Regresión lineal,Controles socioeconómicos,21.1052,19.9393,1.1659,0.2998,0.0866,15
+Regresión lineal,+ territorio (región y ruralidad),19.1374,18.9751,0.1623,0.1405,0.0112,13
+Regresión lineal,+ conectividad del hogar,18.1102,17.8599,0.2504,0.1287,0.0164,15
+Regresión lineal,+ territorio y conectividad (todo),17.449,17.3289,0.1201,0.0842,0.0075,14

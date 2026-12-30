@@ -1,0 +1,18 @@
+﻿Variable,Grupo,Aumento del RMSE al permutar,d.e.
+pct_estrato_0a2,Socioeconómico,4.002,0.4806
+pct_computador,Socioeconómico,3.1089,0.2336
+region_Pacífica,Territorio,2.8159,0.4193
+pct_internet,Socioeconómico,1.7324,0.225
+pct_oficial,Socioeconómico,1.3235,0.2674
+region_Caribe,Territorio,1.0677,0.2232
+conectividad_efectiva,Energía,1.062,0.1716
+pct_mujer,Socioeconómico,0.7428,0.197
+region_Amazonía,Territorio,0.6756,0.1498
+pct_viviendas_rurales,Territorio,0.6639,0.1913
+n_sedes,Escuela,0.5159,0.1351
+icee_prom_movil_2a,Energía,0.3953,0.1569
+log_vss_rural,Energía,0.2385,0.0775
+pandemia,Tiempo,0.2283,0.0912
+icee_rural,Energía,0.2113,0.1061
+icee_urbano,Energía,0.1663,0.1349
+n_estudiantes,Escuela,0.1476,0.116
