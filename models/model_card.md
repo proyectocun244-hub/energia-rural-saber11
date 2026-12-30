@@ -1,19 +1,19 @@
-# Tarjeta del modelo (versión v0.2, ACA 2)
+# Tarjeta del modelo
 
-**Propósito.** Diagnóstico, no predicción: medir cuánta variación del puntaje global rural de Saber 11 (promedio municipal, 2019, 2020 y 2022) se asocia a
-la cobertura eléctrica rural (ICEE de la UPME), después de tener en cuenta el contexto socioeconómico, territorial y escolar (objetivo específico 3).
+**Versión v1.0 (ACA 3).** Modelo final: XGBoost. Estima el puntaje global rural promedio de Saber 11 por municipio y año. Se reentrena en segundos con `notebooks/ACA3_etapa_4.ipynb`, por lo que no se guarda un archivo binario.
 
-**Datos.** Panel municipal rural de 2,627 municipio–año (926 municipios). Prueba: 20 % de los municipios, separados antes de
-cualquier transformación. Variables: 17 seleccionadas con LASSO (estabilidad ≥ 80 % en 15 particiones) e información mutua.
+- **Datos:** ICFES y UPME, 2019, 2020 y 2022. 2.627 municipio-año (2.105 de entrenamiento y 522 de prueba, sin municipios compartidos).
+- **Entradas:** 13 variables de hogar, conectividad, colegio, territorio y cobertura eléctrica (`A2_T03_seleccion_variables.csv`). Ninguna se calcula con el puntaje.
+- **Hiperparámetros:** n_estimators 350, learning_rate 0,0197, max_depth 4, subsample 0,78, colsample_bytree 0,52, reg_lambda 0,34 (Optuna, 40 pruebas, semilla 42).
+- **Selección:** empata con la votación, LightGBM, el bosque aleatorio y SVR (Friedman y Nemenyi); se elige por ser un solo modelo explicable.
 
-**Modelos comparados.** Línea base (promedio), Regresión lineal, Ridge, Lasso, KNN, SVR, Árbol de decisión, Random Forest, HistGradientBoosting, XGBoost, LightGBM, Red neuronal (MLP); además stacking y votación de los tres mejores. Validación: 5 pliegues × 3 repeticiones, agrupados por
-municipio y estratificados por banda de cobertura; búsqueda aleatoria de 20 combinaciones por modelo.
+| Métrica en prueba | XGBoost | IC 95 % | Línea base |
+|---|---|---|---|
+| RMSE (puntos) | 14,61 | 13,13 a 16,11 | 24,85 |
+| MAE (puntos) | 11,07 | 9,99 a 12,19 | 19,09 |
+| R² | 0,65 | 0,56 a 0,72 | -0,00 |
 
-**Mejor modelo: Red neuronal (MLP).** RMSE de validación 15.74 ± 0.88 puntos (línea base 23.67);
-R² 0.554 ± 0.050; en la prueba RMSE 15.15 y R² 0.658. Sin las variables de energía
-el RMSE sube 0.07 ± 0.45 puntos.
-
-**Modelo inferencial.** Panel con efectos fijos de municipio y año y errores agrupados por municipio (H4–H6); ver `results/tables/A2_T18_modelos_panel.csv`.
-
-**Limitaciones.** Asociación, no causalidad. Unidad municipal (no se concluye sobre estudiantes). El ICEE mide cobertura, no calidad del servicio.
-Pocos años por municipio (máximo 3). Usos no recomendados: asignar recursos a un municipio solo con la predicción del modelo.
+- **Versión para uso operativo:** 7 variables (departamento, computador, estrato, internet, ICEE × internet, colegio oficial, madre con media o más), con RMSE de validación de 14,45.
+- **Uso previsto:** describir y comparar municipios, y apoyar la priorización.
+- **Usos no recomendados:** inferir causalidad, evaluar estudiantes, aplicarlo a regiones sin datos o a años posteriores sin validarlo.
+- **Límites:** error mayor en Pacífica y en municipios con 30 estudiantes o menos; al dejar una región por fuera, el R² es casi cero o negativo en cuatro de cinco; el ICEE no mide la calidad del servicio.
