@@ -287,7 +287,7 @@ lazy-loader==0.6
 libclang==18.1.1
 libpysal==4.14.1
 librosa==0.11.0
-lightgbm==4.6.0
+lightgbm==4.7.0
 linkify-it-py==2.2.0
 llvmlite==0.46.0
 locket==1.0.0
@@ -486,7 +486,7 @@ rtree==1.4.1
 safehttpx==0.1.7
 safetensors==0.8.0
 scikit-image==0.25.2
-scikit-learn==1.6.1
+scikit-learn==1.9.1
 scipy==1.16.3
 scooby==0.12.1
 scs==3.3.1
@@ -632,7 +632,7 @@ wrapt==2.5.2
 xarray==2025.12.0
 xarray-einstats==0.11.0
 xee==0.1.2
-xgboost==3.4.1
+xgboost==3.2.0
 xlrd==2.0.2
 xxhash==4.0.2
 xyzservices==2026.9.1
