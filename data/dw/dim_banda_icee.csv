@@ -1,0 +1,4 @@
+id_banda,banda_icee,icee_min,icee_max_excl
+1,Baja (<70 %),0,70.0
+2,Media (70–95 %),70,95.0
+3,Alta (≥95 %),95,100.01
