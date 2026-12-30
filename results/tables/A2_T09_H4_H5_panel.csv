@@ -1,0 +1,7 @@
+﻿Prueba,Estadístico,p,p Holm
+"H4 β ICEE ≠ 0 (MCO agrupado, EE por municipio)",3.4499,0.0006,0.0017
+H4 β ICEE ≠ 0 (efectos fijos municipio y año),0.9713,0.3314,0.3314
+H5 interacción ICEE × año = 0 (Wald),5.0384,0.0805,0.161
+ΔR² del ICEE (MCO agrupado) y f² de Cohen,0.0046,,
+ΔR² del ICEE controlando también internet y computador (sensibilidad),0.0037,,
+ΔR² del ICEE (efectos fijos),0.0001,,

@@ -1,0 +1,10 @@
+﻿Año,Variable,n municipios,I de Moran,E[I] bajo azar,p (999 permutaciones)
+2019,Puntaje global rural,869,0.5847,-0.0012,0.001
+2019,ICEE rural,869,0.5909,-0.0012,0.001
+2019,Residuos del modelo M1,869,0.4727,-0.0012,0.001
+2020,Puntaje global rural,865,0.5821,-0.0012,0.001
+2020,ICEE rural,865,0.6,-0.0012,0.001
+2020,Residuos del modelo M1,865,0.4402,-0.0012,0.001
+2022,Puntaje global rural,891,0.5897,-0.0011,0.001
+2022,ICEE rural,891,0.556,-0.0011,0.001
+2022,Residuos del modelo M1,891,0.4303,-0.0011,0.001

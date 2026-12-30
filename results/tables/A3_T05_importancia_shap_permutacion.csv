@@ -1,0 +1,14 @@
+﻿variable,SHAP,Permutacion,Rango_SHAP,Rango_perm
+cod_depto,8.8868,7.3878,1.0,1.0
+pct_computador,3.0163,1.709,2.0,3.0
+pct_estrato_0a2,2.8578,1.7091,3.0,2.0
+pct_internet,2.2451,0.8544,4.0,4.0
+icee_x_internet,1.8295,0.5614,5.0,5.0
+pct_oficial,0.9609,0.5095,6.0,6.0
+pct_madre_media,0.7593,0.3416,7.0,8.0
+pct_mujer,0.6485,0.4454,8.0,7.0
+log_vt_rural,0.6042,0.046,9.0,12.0
+pct_viviendas_rurales,0.5831,0.17,10.0,9.0
+brecha_icee_urb_rur,0.503,0.1091,11.0,11.0
+icee_rural,0.4745,0.148,12.0,10.0
+desv_icee_depto,0.4597,-0.038,13.0,13.0

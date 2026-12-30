@@ -1,0 +1,5 @@
+﻿Métrica,Valor,Lectura en el problema
+MAE en prueba,11.229,"Para un municipio que el modelo no vio, el puntaje rural estimado se aleja en promedio 11,2 puntos del real (escala 0–500)."
+MAE de la línea base,19.085,"Si solo se usara el promedio nacional, el error promedio sería 19,1 puntos."
+Errores menores de 15 puntos,71.5,"De cada 100 municipios nuevos, en 72 el error es menor de 15 puntos (≈ 0,6 D. E. del puntaje municipal)."
+R² en prueba,0.635,Las variables explican el 63 % de las diferencias de puntaje entre municipios nuevos.

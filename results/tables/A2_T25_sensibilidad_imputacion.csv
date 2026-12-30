@@ -1,0 +1,3 @@
+﻿Imputación,β ICEE (por 10 p. p.),IC95 inf,IC95 sup,p,ρ parcial ICEE–puntaje,RMSE Votación (top 3) (5×3),RMSE regresión lineal (5×3)
+Mediana,0.7154,0.2699,1.161,0.0016,0.2846,14.3851,15.3088
+KNN (5 vecinos),0.4618,-0.0375,0.9611,0.0699,0.2846,14.3859,15.3083

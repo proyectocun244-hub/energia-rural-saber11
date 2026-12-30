@@ -1,0 +1,17 @@
+﻿Variable,Fórmula,Origen,Justificación,Grupo,% faltantes
+brecha_icee_urb_rur,ICEE urbano − ICEE rural,ACA 1,Desigualdad de cobertura dentro del municipio: la zona rural rezagada frente a la cabecera.,Cobertura eléctrica,0.0
+pct_viviendas_rurales,100 × VT rural / VT total,ACA 1,Grado de ruralidad del municipio; controla el aislamiento.,Territorio,0.0
+icee_rural_lag1,"ICEE rural(m, t − 1)",ACA 2,La electricidad actúa con rezago sobre el estudio; el ICEE tiene corte a diciembre del año anterior a la prueba.,Cobertura eléctrica,33.12
+delta_icee_1a,"ICEE rural(m, t) − ICEE rural(m, t − 1)",ACA 2,Capta si la cobertura mejoró o empeoró en el último año (electrificación reciente).,Cobertura eléctrica,33.12
+icee_rural_depto,Σ VCS rural / Σ VT rural del departamento (todos los municipios UPME) × 100,ACA 2,Contexto territorial de cobertura; no usa el puntaje.,Cobertura eléctrica,0.0
+desv_icee_depto,"ICEE rural(m, t) − ICEE rural del departamento(t)",ACA 2,Posición relativa del municipio frente a su departamento.,Cobertura eléctrica,0.0
+icee_x_pandemia,ICEE rural × 1[año = 2020],ACA 2,En 2020 la educación pasó al hogar; la electricidad pudo pesar más (H5).,Cobertura eléctrica,0.0
+icee_x_internet,ICEE rural × % internet / 100,ACA 2,La electricidad habilita la conectividad: efecto conjunto de ambas.,Cobertura eléctrica,0.0
+log_n_estudiantes,ln(n_estudiantes),ACA 2,"Reduce la asimetría del tamaño (asimetría 3,95 en el ACA 1).",Colegio y tamaño,0.0
+log_vt_rural,ln(VT rural),ACA 2,Tamaño de la población rural en escala logarítmica.,Territorio,0.0
+estudiantes_por_sede,n_estudiantes / n_sedes,ACA 2,Concentración de la oferta rural: sedes pequeñas y dispersas frente a sedes grandes.,Colegio y tamaño,0.0
+region (one-hot),Indicadoras de región (Andina de referencia en modelos lineales),ACA 2 (Pipeline),La asociación es heterogénea por región (ACA 1).,Territorio,0.0
+anio (one-hot),Indicadoras de 2020 y 2022 (variables de calendario),ACA 2 (Pipeline),Datos anuales: no hay estacionalidad; el año capta el choque de la pandemia.,Preprocesamiento,0.0
+cod_depto (target encoding),Media del puntaje del departamento estimada con validación cruzada interna (TargetEncoder),ACA 2 (Pipeline),Resume 33 departamentos en una columna sin fuga: se ajusta solo con entrenamiento.,Territorio,0.0
+Escalado,z = (x − media_entrenamiento) / desv_entrenamiento,ACA 2 (Pipeline),"Necesario para Ridge, Lasso, KNN, SVR y MLP.",Preprocesamiento,0.0
+Imputación,KNN (5 vecinos) ajustado con entrenamiento,ACA 2 (Pipeline),Ganó en la comparación del ACA 1 (Tabla 13); cubre el rezago faltante de 2019.,Preprocesamiento,0.0

@@ -1,0 +1,13 @@
+﻿Modelo,Rango_medio,RMSE_media,IC95_inf,IC95_sup,p_Nemenyi_vs_mejor,Equivalente_al_mejor
+Votación (top 3),2.0667,14.4006,12.8619,15.9392,1.0,True
+XGBoost,3.0667,14.4583,12.9066,16.0101,0.9998,True
+LightGBM,3.3333,14.4871,12.982,15.9922,0.9984,True
+Bosque aleatorio,3.6,14.5244,12.9678,16.0809,0.9915,True
+SVR,4.4,14.665,13.4759,15.8542,0.8333,True
+KNN,6.4,14.9024,13.584,16.2208,0.0465,False
+Regresión lineal,7.6,15.3032,13.6916,16.9148,0.0016,False
+Ridge,7.7333,15.3006,13.7346,16.8666,0.001,False
+LASSO,8.2,15.3295,13.6918,16.9671,0.0002,False
+MLP,9.2667,15.7289,14.4155,17.0423,0.0,False
+Árbol de decisión,10.3333,15.9679,14.4748,17.4609,0.0,False
+Línea base (media),12.0,24.0278,22.6327,25.4228,0.0,False

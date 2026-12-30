@@ -1,0 +1,7 @@
+﻿Grupo quitado,Variables quitadas,RMSE media,R² media,Δ RMSE,Δ R²
+Territorio,"pct_viviendas_rurales, log_vt_rural, cod_depto",16.3485,0.5304,1.948,-0.1045
+Socioeconómicas del hogar,"pct_estrato_0a2, pct_madre_media, pct_mujer",15.167,0.5945,0.7664,-0.0404
+Conectividad del hogar,"pct_internet, pct_computador",14.6095,0.624,0.209,-0.0109
+Cobertura eléctrica,"icee_rural, brecha_icee_urb_rur, desv_icee_depto, icee_x_internet",14.4649,0.6319,0.0643,-0.003
+Colegio y tamaño,pct_oficial,14.4317,0.6334,0.0312,-0.0015
+Ninguno (modelo completo),—,14.4006,0.6349,0.0,0.0

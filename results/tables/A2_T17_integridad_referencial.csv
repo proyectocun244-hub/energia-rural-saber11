@@ -1,0 +1,7 @@
+﻿Hecho,Llave,Huérfanos
+fact_saber11_rural,cod_mpio → dim_municipio,0
+fact_saber11_rural,anio → dim_tiempo,0
+fact_saber11_rural,id_banda → dim_banda_icee,0
+fact_cobertura,cod_mpio → dim_municipio,0
+fact_cobertura,anio → dim_tiempo,0
+dim_municipio,region → dim_region,0

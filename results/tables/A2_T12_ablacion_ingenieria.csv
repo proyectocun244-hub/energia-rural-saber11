@@ -1,0 +1,5 @@
+﻿Configuración,Variables,RMSE media,RMSE D. E.,R² media,R² D. E.,Δ RMSE vs. originales
+Votación (top 3) — solo variables originales,10,15.7443,0.919,0.5649,0.0381,0.0
+Votación (top 3) — con ingeniería de características (seleccionadas),13,14.4006,1.2748,0.6349,0.0548,-1.3437000000000001
+Regresión lineal — solo variables originales,10,17.301,1.1046,0.4737,0.0596,0.0
+Regresión lineal — con ingeniería de características,13,15.3032,1.3353,0.5859,0.0732,-1.997799999999998

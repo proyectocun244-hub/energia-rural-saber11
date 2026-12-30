@@ -1,0 +1,23 @@
+﻿variable,info_mutua,coef_lasso_abs,MI > mediana,LASSO ≠ 0,RFE,Votos,Queda,Motivo,Grupo
+cod_depto,0.3958,11.7696,True,True,True,3,True,Consenso ≥ 2 de 3,Territorio
+pct_computador,0.2163,3.7689,True,True,True,3,True,Consenso ≥ 2 de 3,Conectividad del hogar
+icee_x_internet,0.2067,3.2253,True,True,True,3,True,Consenso ≥ 2 de 3,Cobertura eléctrica
+pct_estrato_0a2,0.1711,2.8307,True,True,True,3,True,Consenso ≥ 2 de 3,Socioeconómicas del hogar
+pct_internet,0.1704,1.3136,True,True,True,3,True,Consenso ≥ 2 de 3,Conectividad del hogar
+pct_madre_media,0.1259,0.6504,True,True,True,3,True,Consenso ≥ 2 de 3,Socioeconómicas del hogar
+brecha_icee_urb_rur,0.1258,0.2794,True,True,True,3,True,Consenso ≥ 2 de 3,Cobertura eléctrica
+pct_oficial,0.1252,6.0623,True,True,True,3,True,Consenso ≥ 2 de 3,Colegio y tamaño
+pct_viviendas_rurales,0.0997,0.0488,False,True,True,2,True,Consenso ≥ 2 de 3,Territorio
+desv_icee_depto,0.0689,1.1259,False,True,True,2,True,Consenso ≥ 2 de 3,Cobertura eléctrica
+pct_mujer,0.0081,0.7198,False,True,True,2,True,Consenso ≥ 2 de 3,Socioeconómicas del hogar
+log_vt_rural,0.0044,0.2414,False,True,True,2,True,Consenso ≥ 2 de 3,Territorio
+icee_rural_depto,0.2029,0.0,True,False,False,1,False,Descartada,Cobertura eléctrica
+icee_rural,0.1107,0.0,True,False,False,1,True,Variable de interés (se conserva por diseño),Cobertura eléctrica
+icee_rural_lag1,0.102,0.0,True,False,False,1,False,Descartada,Cobertura eléctrica
+region,0.1008,1.5416,False,True,False,1,False,Descartada,Territorio
+icee_x_pandemia,0.0433,1.2069,False,True,False,1,False,Descartada,Cobertura eléctrica
+estudiantes_por_sede,0.0274,0.6027,False,True,False,1,False,Descartada,Colegio y tamaño
+log_n_estudiantes,0.0147,0.9233,False,True,False,1,False,Descartada,Colegio y tamaño
+n_estudiantes,0.006,0.0,False,False,True,1,False,Descartada,Colegio y tamaño
+delta_icee_1a,0.051,0.0,False,False,False,0,False,Descartada,Cobertura eléctrica
+anio_cat,0.0028,0.0,False,False,False,0,False,Descartada,Tiempo

@@ -1,0 +1,16 @@
+﻿Objeto,Total de control,Fuente original,Modelo / tablero,Diferencia,Explicación
+fact_saber11_rural,Registros (municipio–año rurales),2820.0,2627.0,-193.0,193 municipio–año excluidos por la regla de ≥ 10 estudiantes o por no tener ICEE (ETL del ACA 1)
+fact_saber11_rural,Registros tras aplicar la misma regla de exclusión,2627.0,2627.0,0.0,Coincide
+fact_saber11_rural,Estudiantes rurales (conteo),243471.0,242126.0,-1345.0,1345 estudiantes de municipio–año excluidos por la misma regla
+fact_saber11_rural,Estudiantes rurales tras la misma regla,242126.0,242126.0,0.0,Coincide
+fact_saber11_rural,Suma del puntaje global rural tras la misma regla,55440236.0,55440236.0,0.0,Coincide
+fact_cobertura,VT rural 2019 (viviendas),4334494.0,4334494.0,0.0,Coincide
+fact_cobertura,VT rural 2020 (viviendas),4419654.0,4419654.0,0.0,Coincide
+fact_cobertura,VT rural 2021 (viviendas),4491715.0,4491715.0,0.0,Coincide
+fact_cobertura,VT rural 2022 (viviendas),4565960.0,4565960.0,0.0,Coincide
+fact_cobertura,VT rural 2023 (viviendas),4644936.0,4644936.0,0.0,Coincide
+fact_cobertura,VT rural 2024 (viviendas),4729817.0,4729817.0,0.0,Coincide
+fact_cobertura,Registros municipio–año,6732.0,6732.0,0.0,Coincide
+KPI 1,Puntaje global rural 2019,228.5688837463603,228.569,0.000116,Coincide
+KPI 1,Puntaje global rural 2020,228.4642370134047,228.464,-0.000237,Coincide
+KPI 1,Puntaje global rural 2022,229.80395358329932,229.804,4.6e-05,Coincide

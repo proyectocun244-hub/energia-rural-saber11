@@ -1,0 +1,13 @@
+﻿Modelo,RMSE semillas 42–44,RMSE semillas 2026–2028,Puesto (42–44),Puesto (2026–2028)
+Votación (top 3),14.401,14.33,1,1
+XGBoost,14.458,14.433,2,4
+LightGBM,14.487,14.414,3,3
+Bosque aleatorio,14.524,14.403,4,2
+SVR,14.665,14.573,5,5
+KNN,14.902,14.873,6,6
+Ridge,15.301,15.29,7,7
+Regresión lineal,15.303,15.291,8,8
+LASSO,15.329,15.313,9,9
+MLP,15.729,15.425,10,10
+Árbol de decisión,15.968,16.067,11,11
+Línea base (media),24.028,23.992,12,12

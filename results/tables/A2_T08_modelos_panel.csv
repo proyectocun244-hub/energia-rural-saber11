@@ -1,0 +1,8 @@
+﻿Modelo,n,R²,R² ajustado,β ICEE (por 10 p. p.),EE agrupado,IC95 inf,IC95 sup,p
+M0 controles + año + región,2627,0.399,0.3967,,,,,
+M1 = M0 + ICEE rural,2627,0.4037,0.4012,0.8076,0.2341,0.3488,1.2664,0.0006
+S0 controles + conectividad + año + región,2627,0.4772,0.4748,,,,,
+S1 = S0 + ICEE rural (sensibilidad),2627,0.481,0.4784,0.7271,0.2238,0.2883,1.1658,0.0012
+M2 efectos fijos municipio y año + ICEE,2627,0.9348,0.8989,0.2236,0.2302,-0.2276,0.6747,0.3314
+M2b efectos fijos municipio y año (sin ICEE),2627,0.9347,0.8989,,,,,
+M3 = M1 + ICEE × año (H5),2627,0.404,0.401,0.9849,0.2675,0.4605,1.5093,0.0002

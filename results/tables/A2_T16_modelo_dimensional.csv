@@ -1,0 +1,7 @@
+﻿Tabla,Tipo,Filas,Columnas
+dim_municipio,Dimensión,1122,"cod_mpio, municipio, cod_depto, departamento, region, en_panel_saber11"
+dim_tiempo,Dimensión,6,"anio, periodo, tiene_saber11_abierto"
+dim_region,Dimensión,5,"region, descripcion"
+dim_banda_icee,Dimensión,3,"id_banda, banda_icee, icee_min, icee_max_excl"
+fact_saber11_rural,Hechos,2627,"cod_mpio, anio, n_estudiantes, n_sedes, punt_global, punt_global_urbano, n_estudiantes_urbano, pct_internet, pct_computador, pct_estrato_0a2, pct_madre_media, suma_puntaje, suma_puntaje_urbano, id_banda"
+fact_cobertura,Hechos,6732,"cod_mpio, anio, vt_rural, icee_rural, icee_urbano, icee_total, vt_total, vcs_rural, vss_rural, id_banda"

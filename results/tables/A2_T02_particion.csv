@@ -1,0 +1,3 @@
+﻿Conjunto,Municipio–año,Municipios,Media del puntaje,D. E.,ICEE rural medio,Municipios compartidos
+Entrenamiento (validación cruzada),2105,740,228.57,24.01,77.88,0
+Prueba (separado antes de transformar),522,186,227.33,24.84,77.87,0

@@ -1,0 +1,7 @@
+﻿KPI,Fórmula,Referencia
+KPI 1. Puntaje global rural,Σ suma_puntaje / Σ n_estudiantes (fact_saber11_rural),Media rural 2019 (línea base)
+KPI 2. Brecha urbano–rural,PG urbano ponderado − PG rural ponderado (municipios con ambas zonas),Brecha 2019
+KPI 3. ICEE rural nacional,100 × Σ VCS rural / Σ VT rural (fact_cobertura),Año anterior; bandas 70 % y 95 %
+KPI 4. Diferencia por cobertura,PG medio banda Alta − PG medio banda Baja,0 (sin diferencia)
+KPI 5. Asociación,ρ de Spearman ICEE rural – PG (IC 95 % bootstrap),"ρ = 0; relevante si |ρ| ≥ 0,10"
+KPI 6. Varianza asociada,ΔR² del ICEE sobre controles + efectos fijos de año y región,"ΔR² ≥ 0,02"

@@ -1,0 +1,7 @@
+﻿Variante,Variables,RMSE,DE,IC95_inf,IC95_sup,R2,Delta_RMSE,Delta_IC_inf,Delta_IC_sup,p_corregida
+Modelo completo (XGBoost),13,14.4826,1.2882,12.9278,16.0374,0.6306,0.0,0.0,0.0,
+Sin ingeniería de características,10,15.7327,0.9257,14.6155,16.85,0.5655,1.2501,0.3085,2.1916,0.0129
+Sin selección de variables (22),22,14.267,1.2468,12.7621,15.7718,0.6416,-0.2157,-0.4217,-0.0096,0.0415
+Sin optimización (valores por defecto),13,15.7562,1.2845,14.2059,17.3065,0.5629,1.2735,0.8553,1.6917,0.0
+Sin codificación del departamento,12,16.2991,0.9175,15.1917,17.4065,0.5335,1.8165,0.6868,2.9461,0.0039
+Sin variables de cobertura eléctrica,9,14.5153,1.2401,13.0185,16.0121,0.6293,0.0327,-0.1648,0.2301,0.7282

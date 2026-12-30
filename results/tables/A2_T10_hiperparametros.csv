@@ -1,0 +1,12 @@
+﻿Modelo,Espacio de búsqueda,Pruebas,Mejores valores,RMSE validación (búsqueda),Tiempo de búsqueda (s)
+Ridge,"alpha ∈ [10⁻³, 10³] (log)",40,"{""alpha"": 120.33942587862643}",15.408,5.2
+LASSO,"alpha ∈ [10⁻⁴, 10] (log)",40,"{""alpha"": 0.3204888885341094}",15.387,5.2
+KNN,"n_neighbors ∈ [3, 60]; weights ∈ {uniform, distance}; p ∈ {1, 2}",40,"{""n_neighbors"": 17, ""weights"": ""distance"", ""p"": 1}",14.765,9.0
+SVR,"C ∈ [0,1, 1000] (log); epsilon ∈ [0,1, 10] (log); gamma ∈ [10⁻⁴, 1] (log); kernel RBF",40,"{""C"": 39.610399071388514, ""epsilon"": 0.46320113473781155, ""gamma"": 0.030689636872878685}",14.715,55.9
+Árbol de decisión,"max_depth ∈ [2, 15]; min_samples_leaf ∈ [1, 60]; min_samples_split ∈ [2, 60]",40,"{""max_depth"": 7, ""min_samples_leaf"": 30, ""min_samples_split"": 57}",15.512,7.2
+Bosque aleatorio,"n_estimators ∈ [100, 500]; max_depth ∈ [3, 20]; min_samples_leaf ∈ [1, 20]; max_features ∈ [0,2, 1]",40,"{""n_estimators"": 250, ""max_depth"": 9, ""min_samples_leaf"": 10, ""max_features"": 0.5007253281065185}",14.307,122.7
+XGBoost,"n_estimators ∈ [100, 800]; learning_rate ∈ [0,01, 0,3] (log); max_depth ∈ [2, 8]; subsample ∈ [0,5, 1]; colsample_bytree ∈ [0,4, 1]; reg_lambda ∈ [10⁻³, 10] (log)",40,"{""n_estimators"": 350, ""learning_rate"": 0.019742419915331256, ""max_depth"": 4, ""subsample"": 0.7805066930312762, ""colsample_bytree"": 0.5192734044611312, ""reg_lambda"": 0.340243633964513}",14.292,78.4
+LightGBM,"n_estimators ∈ [100, 800]; learning_rate ∈ [0,01, 0,3] (log); num_leaves ∈ [4, 64]; min_child_samples ∈ [5, 60]; subsample ∈ [0,5, 1]; colsample_bytree ∈ [0,4, 1]; reg_lambda ∈ [10⁻³, 10] (log)",40,"{""n_estimators"": 400, ""learning_rate"": 0.010831726518982676, ""num_leaves"": 38, ""min_child_samples"": 14, ""subsample"": 0.6361286803224719, ""colsample_bytree"": 0.5641757294792077, ""reg_lambda"": 2.247971921765131}",14.349,117.7
+MLP,"hidden_layer_sizes ∈ {(32), (64), (64, 32), (128, 64)}; alpha ∈ [10⁻⁵, 1] (log); learning_rate_init ∈ [10⁻⁴, 10⁻²] (log); ReLU, Adam, parada temprana",40,"{""hidden_layer_sizes"": ""(128, 64)"", ""alpha"": 0.8101219335215533, ""learning_rate_init"": 0.008991465277102241}",15.279,525.2
+Línea base (media),Sin hiperparámetros que ajustar,0,—,,0.0
+Regresión lineal,Sin hiperparámetros que ajustar,0,—,,0.0

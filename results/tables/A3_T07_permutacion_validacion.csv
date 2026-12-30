@@ -1,0 +1,14 @@
+﻿variable,Delta_RMSE_perm,Queda
+cod_depto,5.8593,True
+pct_estrato_0a2,1.5271,True
+pct_computador,1.4314,True
+pct_internet,0.7906,True
+icee_x_internet,0.5126,True
+pct_oficial,0.307,True
+pct_madre_media,0.2538,True
+log_vt_rural,0.0932,False
+pct_mujer,0.0861,False
+icee_rural,0.0713,False
+pct_viviendas_rurales,0.0398,False
+brecha_icee_urb_rur,0.0349,False
+desv_icee_depto,0.0076,False
